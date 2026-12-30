@@ -10,8 +10,12 @@ The top level of this repository is the new-client offer page for Belcher Animal
 ## Custom address
 Planned address: `offers.belcheranimalhospital.com`
 
-1. At the domain's DNS provider, add a CNAME record: host `offers`, value `zarkara.github.io`.
-2. In Settings, Pages, enter the custom domain and save. When the check passes, tick "Enforce HTTPS".
+1. In your GitHub account settings, Pages, verify the domain. This stops anyone else from using it.
+2. In this repository's Settings, Pages, enter the custom domain and save.
+3. Then, at the domain's DNS provider, add a CNAME record: host `offers`, value `zarkara.github.io`.
+4. When the check passes, tick "Enforce HTTPS".
+
+Keep this order. A DNS record that points to GitHub before the domain is claimed can be taken over by someone else.
 
 GitHub Pages allows one custom address per repository, so another hospital's page needs its own repository.
 
